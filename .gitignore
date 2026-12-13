@@ -1,0 +1,21 @@
+# Tout ignorer par défaut
+*
+# Réautoriser la descente dans les dossiers
+!*/
+# Mais ne jamais descendre dans ceux-ci
+.venv/
+.vscode/
+__pycache__/
+.ipynb_checkpoints/
+
+# Fichiers autorisés
+!.gitignore
+!README.md
+!LICENSE
+!requirements.txt
+!notebooks/*.ipynb
+!scripts/*.py
+!powerbi/*.pbix
+!data/README.md
+!data/cantons_44.geojson
+!images/*.png
